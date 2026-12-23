@@ -1,26 +1,199 @@
-<!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="referrer" content="no-referrer">
-<title>第一阶段文献投票</title>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src https://api.github.com; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>空中机器人协同灵巧操作 · 2026 第一阶段文献投票</title>
+<meta name="description" content="从 6 篇候选论文中选出最能支撑第一阶段进展的一篇。"><link rel="icon" href="data:,">
 <style>
-body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f6f8fc;color:#162f59;font:16px/1.7 system-ui,sans-serif}main{max-width:28em;margin:24px}h1{font-size:26px}a{color:#1959bc;font-weight:600}p{color:#425c7f}
-</style></head>
-<body>
-<main><h1>第一阶段文献投票</h1>
-<p id="message">本次投票于北京时间 2026 年 12 月 30 日 17:00 截止。</p>
-<a id="open" href="https://aerial-robotics-phase1.cloudlessebony512.chatgpt.site/">进入投票页</a>
-</main>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fc;color:#132849;font-family:Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}button,input{font:inherit}button,a,summary{cursor:pointer}button,a,.brand,.tags,.meta,.row,.top,.chip,nav{display:flex;align-items:center;gap:8px}button{background:none;color:inherit;justify-content:center;border:0;padding:0}a{color:#2055bd;text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #60a5fa;outline-offset:3px}svg{flex-shrink:0}
+.wrap{max-width:1176px;margin:auto;padding:0 32px}header{background:#fff;border-bottom:1px solid #e0e7f1}.top,.row{justify-content:space-between}.top{height:68px}.brand{font-size:17px;font-weight:700;gap:11px}.brand i{display:grid;place-items:center;color:white;background:#2159c9;border-radius:10px;width:35px;height:35px}.share{font-size:14px;padding:7px 14px;border:1px solid #d5dfea;border-radius:9px;background:white}.share:hover,.chip:hover{border-color:#6596e3;color:#174cad}
+.hero{display:flex;position:relative;align-items:center;justify-content:space-between;padding:31px 0 28px;isolation:isolate}.kicker{font-size:14px;color:#43648a;font-weight:600;letter-spacing:.06em}.hero h1{margin:6px 0;font-size:clamp(30px,3.45vw,44px);line-height:1.35;letter-spacing:-.035em}.hero p{margin:0;color:#4c6382}.art{width:39%;position:absolute;right:0;z-index:-1}
+main{display:grid;grid-template-columns:minmax(0,1fr) 322px;gap:25px;align-items:start;padding-bottom:50px}nav{flex-wrap:wrap;margin-bottom:16px;gap:8px}.chip{font-size:14px;font-weight:550;color:#445875;padding:7px 13px;background:white;border-radius:24px;border:1px solid #d9e1ee}.chip.active{background:#16396f;border-color:#16396f;color:white}.chip small{font-size:13px;opacity:.85}
+article,.box{background:white;border:1px solid #dce4f0;border-radius:16px;box-shadow:0 3px 9px #20386604}article{display:flex;gap:16px;padding:22px 24px;position:relative;margin-bottom:15px;transition:border-color .15s}article:hover{border-color:#90acdb}article:has(:checked){border-color:#2864dc;box-shadow:inset 0 0 0 1px #2864dc;background:#fafdff}article:has(:focus-visible){outline:3px solid #80afff}input[type=radio]{accent-color:#215bce;flex-shrink:0;width:21px;height:21px;margin:2px 0 0;cursor:pointer}h2{margin:7px 0 3px;font-size:20px;line-height:1.45;letter-spacing:-.01em}label{cursor:pointer}h2 label:after{content:"";position:absolute;inset:0}article a,article details{position:relative}article .meta{font-size:14px;color:#627590;flex-wrap:wrap;gap:5px 12px}.meta b{color:#214f9f}.en{font-size:14px;color:#5e708b;line-height:1.5;overflow-wrap:anywhere}article p{margin:11px 0 14px;color:#324762;line-height:1.8}.tags,.row{flex-wrap:wrap}.tag{border-radius:6px;font-size:13px;padding:3px 9px;font-weight:550}.t1{color:#076756;background:#e4f6ee}.t2{color:#234eaa;background:#e6efff}.t3{color:#6344ad;background:#f1edff}.t4{color:#964713;background:#fff0de}.t5{color:#12637b;background:#e3f5fa}.row a{font-size:14px;gap:5px}.row a svg{width:16px}details{font-size:14px;color:#516681;margin-top:12px}summary{width:fit-content}details span{display:block;margin-top:5px}article details{width:fit-content}
+aside{position:sticky;top:20px}.box{padding:22px;margin-bottom:16px}.box h2{margin:0 0 14px;font-size:19px}.pick{background:#f0f5fe;padding:14px;border-radius:10px;color:#254775;font-size:15px;font-weight:600;margin-bottom:18px;min-height:52px}.box label{font-size:15px;font-weight:600}.box label span{font-weight:400;color:#596e89;font-size:14px}input[type=text]{width:100%;padding:10px 12px;margin:6px 0 4px;border-radius:9px;border:1px solid #cdd9ea;color:#173151;background:white}input[type=text]:focus{outline:2px solid #4384ea}input::placeholder{color:#74859d}.hint{font-size:13px;color:#61738a;margin:3px 0 17px}.primary,.secondary{width:100%;padding:11px;border-radius:9px;font-weight:600}.primary{background:#225bcf;color:#fff}.primary:disabled{background:#e1e8f3;color:#5b718e;cursor:default}.primary:not(:disabled):hover{background:#1747ad}.secondary{color:#285699;margin-top:7px;font-size:15px;padding-bottom:2px}.about{padding:0 9px;color:#546883;font-size:14px}.about p{margin:8px 0}.about a{margin-top:14px;width:fit-content}.about summary{font-weight:600}.about details{margin-top:0}#status{color:#106854;font-size:14px;margin-top:10px}#status:empty{display:none}
+dialog{width:min(560px,94vw);border:0;border-radius:18px;color:inherit;padding:0;max-height:86dvh}dialog::backdrop{background:#0c1d3e66}.dialog-top{padding:17px 24px;background:white;border-bottom:1px solid #e0e6ef;position:sticky;top:0}.dialog-top h2{margin:0}.close{width:32px;height:32px;background:#eef3fa;border-radius:50%;font-size:22px}#chart{padding:0 24px 24px;font-size:15px}.bar{height:7px;background:#edf1f8;border-radius:6px;margin:7px 0 16px;overflow:hidden}.bar i{display:block;background:#316bdb;height:100%;border-radius:6px}.result{display:flex;gap:12px;justify-content:space-between}.result b{white-space:nowrap;color:#2656a6}#dock{display:none}[hidden]{display:none!important}
+@media(max-width:1010px){.wrap{padding:0 20px}main{grid-template-columns:minmax(0,1fr) 278px;gap:16px}.chip{padding:6px 10px}article,.box{padding:18px}.art{width:34%}}
+@media(max-width:820px){.wrap{padding:0 16px}.top{height:59px}.hero{padding:24px 0 20px}.art{display:none}main{display:block;padding-bottom:110px}.hero p{font-size:15px}.kicker{font-size:13px}.brand{font-size:16px}.share{padding:6px 10px}.chip{padding:5px 10px}nav{gap:7px}article{gap:10px;padding:16px 14px;margin-bottom:12px}article h2{font-size:18px}.row{gap:10px}.tags{gap:5px}article p{line-height:1.7}.meta{line-height:1.45}.en{font-size:13px}.tag{font-size:12px}aside{position:static}#dock{display:flex;align-items:center;gap:12px;position:fixed;bottom:0;left:0;right:0;background:#fffe;backdrop-filter:blur(12px);border-top:1px solid #dce4ef;padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px #14346008}#dock .primary{width:auto;padding:10px 16px;flex-shrink:0}#short{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:14px;flex:1;text-align:left}#dock .secondary{width:auto;flex-shrink:0;margin:0;padding:8px 0}#ballot{scroll-margin-top:12px}}
+.meta .kind{color:#496183;margin-left:auto;font-size:13px}.evidence,#filterNote{font-size:15px;line-height:1.75;color:#304c71;background:#f1f6fd;border-left:3px solid #749fe2;padding:10px 13px;margin-bottom:15px;border-radius:0 8px 8px 0}.evidence b{color:#2355a8;margin-right:10px}.t3{background:#fff1d9;color:#8f4813}.t4{background:#f2edff;color:#6641a2}.refs{padding:19px 22px;background:#fff;border:1px solid #dce4f0;border-radius:16px;color:#394e6a}.refs h2{color:#132849;margin:0}.refs p{margin:5px 0 13px;font-size:14px}.refs div{border-top:1px solid #e2e9f2;padding:12px 0}.refs a{font-weight:600;margin-bottom:4px}.refs div:last-child{padding-bottom:0}#filterNote{background:#eaf1fd}article p{margin-bottom:11px} @media(max-width:820px){.meta .kind{margin-left:0}.brand{font-size:15px;gap:7px}.brand i{width:29px;height:29px}.share{font-size:13px}.evidence{font-size:14px}.refs{margin-bottom:16px}.hero p{max-width:34em} .hero .kicker{font-size:13px}}@media(max-width:370px){.brand i,.share svg{display:none}.brand{font-size:14px}}
+.guide{margin:0 0 13px;font-size:15px;color:#405776}#ready{margin-top:12px}#post{background:#16396f;justify-content:center;box-sizing:border-box;font-size:15px}#recopy{width:100%;font-size:14px;color:#2159c9;margin:10px auto}#payload{box-sizing:border-box;width:100%;height:95px;font-size:14px;resize:vertical;margin-bottom:8px}#status{font-size:15px}aside{max-height:calc(100dvh - 34px);overflow:auto;scrollbar-width:thin}@media(max-width:820px){aside{max-height:none;overflow:visible}} </style></head><body>
+<header><div class="wrap top"><div class="brand"><i><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg></i>空中机器人协同灵巧操作</div><button class="share" id="copy"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M10 13a5 5 0 007 .5l3-3a5 5 0 00-7-7l-1 1M14 11a5 5 0 00-7-.5l-3 3a5 5 0 007 7l1-1"/></svg>复制链接</button></div></header>
+<div class="wrap"><section class="hero"><div><div class="kicker">西湖大学 · 赵世钰课题组　/　2026 年度</div><h1>第一阶段文献投票</h1><p>请从 6 篇候选论文中，选出最能支撑第一阶段进展的一篇。</p><p style="font-size:14px;color:#2558a8;margin-top:8px;font-weight:600">截止时间　2026 年 12 月 30 日 17:00（北京时间）</p></div><svg viewBox="0 0 440 172" fill="none" class="art" aria-hidden="true"><defs>
+<pattern id="dot" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#aacaf7" opacity=".53"/></pattern>
+<g id="wing" stroke="currentColor" stroke-width="1.5"><ellipse rx="31" ry="11" fill="#edf6ff"/><ellipse rx="24" ry="8" stroke-dasharray="3 3"/><path d="M-22 -4Q-13 4 0 0Q14 -4 22 4Q10 6 0 0Q-9 -5 -22 -4" fill="currentColor"/><circle r="3" fill="white"/></g>
+<g id="air"><g stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M-56 -18L56 18M56 -18L-56 18"/></g><path d="M-21 -5L0 -12L21 -5V5L0 14L-21 5Z" fill="white" stroke="currentColor" stroke-width="2"/><path d="M-21 -5L0 3L21 -5M0 3v11" stroke="currentColor" stroke-width="2"/>
+<use href="#wing" x="-56" y="-22"/><use href="#wing" x="56" y="-22"/><use href="#wing" x="-56" y="16"/><use href="#wing" x="56" y="16"/></g></defs>
+<rect width="440" height="172" fill="url(#dot)"/><g stroke="#85adeb" stroke-dasharray="4 5" stroke-width="1.2"><path d="M12 152C114 152 197 23 311 38S418 158 240 139S6 41 88 38L246 77 374 120 88 38"/></g>
+<g color="#598bd8"><use href="#air" transform="translate(88 38) rotate(7) scale(.45)"/><use href="#air" transform="translate(375 120) rotate(-8) scale(.51)"/></g><use href="#air" color="#245ccc" transform="translate(239 73) rotate(-10) scale(1.18)"/><g fill="#18aa96"><circle cx="60" cy="143" r="4"/><circle cx="355" cy="49" r="4"/><circle cx="185" cy="129" r="3"/></g></svg></section>
+<main><section><nav aria-label="按方向筛选"><button class="chip active" aria-pressed="true" data-filter="0">全部 <small>6</small></button><button class="chip " aria-pressed="false" data-filter="1">硬件平台 <small>4</small></button><button class="chip " aria-pressed="false" data-filter="2">精度 <small>1</small></button><button class="chip " aria-pressed="false" data-filter="3">力度 <small>1</small></button><button class="chip " aria-pressed="false" data-filter="4">敏捷度 <small>3</small></button><button class="chip " aria-pressed="false" data-filter="5">群体协同 <small>3</small></button></nav>
+<div id="filterNote" hidden aria-live="polite"></div><div id="list"><article data-tags="1,2,3,4" data-id="1">
+ <input type="radio" name="choice" value="1" id="v1" aria-label="PreGME：空中机械臂的预设性能跟踪控制">
+ <div class="body"><div class="meta"><b>IEEE TIE</b><span>2026.03 接收</span><span class="kind">小脑控制 · 本体开发</span></div>
+ <h2><label for="v1">PreGME：空中机械臂的预设性能跟踪控制</label></h2>
+ <div class="en" lang="en">PreGME: Prescribed Performance Control of Aerial Manipulators based on Variable-Gain ESO</div>
+ <p>四旋翼搭载六自由度机械臂和两指夹爪。控制器用变增益扩张状态观测器估计机臂耦合力与力矩，再用预设误差轨迹约束飞行基座的跟踪误差。</p><div class="evidence"><b>项目关联</b>实机转棍与拉车实验支撑平台集成和动态抗扰。拉车验证了受力时的稳定性，对力度控制仅有间接支撑，尚未验证末端六维接触力主动调节。</div>
+ <div class="row"><div class="tags"><span class="tag t1">硬件平台</span><span class="tag t2">精度</span><span class="tag t3">力度 · 间接</span><span class="tag t4">敏捷度</span></div><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2512.22957"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> 阅读原文</a></div>
+ <details><summary>作者信息</summary><span>M. Ji, S. Guo, Z. Li, J. Shen, H. Cao, S. Zhao</span></details></div></article><article data-tags="5,1" data-id="2">
+ <input type="radio" name="choice" value="2" id="v2" aria-label="GenSwarm：从自然语言指令到多机器人协同执行">
+ <div class="body"><div class="meta"><b>npj Robotics</b><span>2026.01 发表 · 2025.10 接收</span><span class="kind">群脑协同 · 本体开发</span></div>
+ <h2><label for="v2">GenSwarm：从自然语言指令到多机器人协同执行</label></h2>
+ <div class="en" lang="en">GenSwarm: Scalable Multi-Robot Code-Policy Generation and Deployment via Language Models</div>
+ <p>多个语言智能体把自然语言任务转化为可执行的策略代码，再将代码与运行环境部署到仿真和真实机器人集群。</p><div class="evidence"><b>项目关联</b>支撑群脑的指令理解、技能组织和多机部署。是否已接入强化学习策略，还需查看系统联调记录。</div>
+ <div class="row"><div class="tags"><span class="tag t5">群体协同</span><span class="tag t1">硬件平台</span></div><a target="_blank" rel="noopener noreferrer" href="https://www.nature.com/articles/s44182-025-00065-w"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> 阅读原文</a></div>
+ <details><summary>作者信息</summary><span>W. Ji, H. Chen, M. Chen, G. Zhu, L. Xu, R. Groß, R. Zhou, M. Cao, S. Zhao</span></details></div></article><article data-tags="4" data-id="3">
+ <input type="radio" name="choice" value="3" id="v3" aria-label="GEAR：用一套策略学习多种无人机特技动作">
+ <div class="body"><div class="meta"><b>ICRA</b><span>2026.02 接收</span><span class="kind">小脑控制</span></div>
+ <h2><label for="v3">GEAR：用一套策略学习多种无人机特技动作</label></h2>
+ <div class="en" lang="en">Multi-Task Reinforcement Learning of Drone Aerobatics by Exploiting Geometric Symmetries</div>
+ <p>通过旋转对称性共享动作经验，再用特征线性调制（FiLM）区分任务。无人机在实机实验中完成翻转、横滚等动作，也能组合基础动作。</p><div class="evidence"><b>项目关联</b>支撑强化学习驱动的敏捷飞行和多任务切换。验证对象是飞行器，机身与机械臂的全身协同仍需单独测试。</div>
+ <div class="row"><div class="tags"><span class="tag t4">敏捷度</span></div><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2602.10997"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> 阅读原文</a></div>
+ <details><summary>作者信息</summary><span>Z. Guo, Z. Yin, G. Zhu, S. Zhao</span></details></div></article><article data-tags="5" data-id="4">
+ <input type="radio" name="choice" value="4" id="v4" aria-label="简单奖励如何促成复杂的群体行为？">
+ <div class="body"><div class="meta"><b>IROS</b><span>2026.06 接收</span><span class="kind">群脑协同</span></div>
+ <h2><label for="v4">简单奖励如何促成复杂的群体行为？</label></h2>
+ <div class="en" lang="en">Unveiling Complex Collective Behaviors from Simple Rewards</div>
+ <p>用智能体响应图分析多智能体强化学习策略，找出机器人趋近和避让的区域。在协同拼图任务中，机器人会随占用情况变化，转向尚未填满的区域。</p><div class="evidence"><b>项目关联</b>支撑群体强化学习策略的分析与解释。与 GenSwarm 互补，两篇论文分别验证了协同控制框架中的不同环节。</div>
+ <div class="row"><div class="tags"><span class="tag t5">群体协同</span></div><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2607.12861"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> 阅读原文</a></div>
+ <details><summary>作者信息</summary><span>Y. Mi, J. Li, L. Li, S. Zhao</span></details></div></article><article data-tags="1,5" data-id="5">
+ <input type="radio" name="choice" value="5" id="v5" aria-label="Infra-Swarm：近红外视觉集群平台">
+ <div class="body"><div class="meta"><b>IROS</b><span>2026.06 接收</span><span class="kind">本体开发 · 群脑协同</span></div>
+ <h2><label for="v5">Infra-Swarm：近红外视觉集群平台</label></h2>
+ <div class="en" lang="en">Infra-Swarm: Robust Vision-Based Multi-Robot Swarming Via Near-Infrared Spectral Vision</div>
+ <p>机器人利用近红外光源、窄带滤光片和四个灰度相机，依据光斑方位与亮度测量邻机三维位置，在光照变化下维持厘米级相对定位。</p><div class="evidence"><b>项目关联</b>支撑多机实验平台的硬件搭建与邻机感知。这里测量的是相对定位精度，不能据此推断空中机械臂的末端跟踪精度。</div>
+ <div class="row"><div class="tags"><span class="tag t1">硬件平台</span><span class="tag t5">群体协同</span></div><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2607.12489"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> 阅读原文</a></div>
+ <details><summary>作者信息</summary><span>H. Chen, Q. Li, W. Xiang, X. Lin, Z. Ning, S. Zhao</span></details></div></article><article data-tags="4,1" data-id="6">
+ <input type="radio" name="choice" value="6" id="v6" aria-label="无人机非平衡机动中的时间最优规划与强化学习">
+ <div class="body"><div class="meta"><b>IFAC World Congress</b><span>2026.02 接收</span><span class="kind">小脑控制 · 本体开发</span></div>
+ <h2><label for="v6">无人机非平衡机动中的时间最优规划与强化学习</label></h2>
+ <div class="en" lang="en">Non-equilibrium MAV-capture-MAV via time-optimal planning and reinforcement learning</div>
+ <p>研究团队搭建紧凑型飞行平台，在非平衡飞行任务中比较时间最优规划与强化学习，并通过实机实验验证学习策略对动态变化的适应能力。</p><div class="evidence"><b>项目关联</b>为飞行器快速状态转换和实时控制提供实验依据。平台用于空中捕获，能支持敏捷飞行的论证，对机械臂灵巧操作的支撑有限。</div>
+ <div class="row"><div class="tags"><span class="tag t4">敏捷度</span><span class="tag t1">硬件平台</span></div><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2503.06578"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> 阅读原文</a></div>
+ <details><summary>作者信息</summary><span>C. Zheng, Z. Guo, Z. Yin, C. Wang, Z. Wang, S. Zhao</span></details></div></article></div>
+<section class="refs"><h2>补充阅读</h2><p>以下文献提供前期研究基础或概念说明，不参与本轮投票。</p>
+<div><a href="https://arxiv.org/abs/2506.01538" target="_blank" rel="noopener noreferrer">LAMARL · IEEE RA-L 2025</a>大语言模型生成先验策略与奖励函数，再指导多智能体强化学习训练。与项目拟结合的两类方法最直接相关。</div>
+<div><a href="https://www.nature.com/articles/s41586-025-09575-x" target="_blank" rel="noopener noreferrer">FlyingToolbox · Nature 2025</a>验证上下近距离飞行时的协同对接与空中换工具，为平台搭建和高精度协同提供前期依据。</div>
+<div><a href="https://arxiv.org/abs/2509.10065" target="_blank" rel="noopener noreferrer">空中操作预设性能运动学跟踪 · IEEE RA-L 2025</a>将末端误差约束与二次规划结合，在物理约束下分配基座和机械臂的运动指令，补充末端精度方面的依据。</div>
+<div><a href="https://www.nature.com/articles/s41928-025-01558-0" target="_blank" rel="noopener noreferrer">多机器人系统的通用群体智能 · Nature Electronics 2026</a>这篇评论解释了集群为何需要跨任务迁移能力，可用来说明群脑的研究动机。</div>
+</section></section>
+<aside><form class="box" id="ballot"><div class="row"><h2>我的投票</h2><span class="hint">单选 · 可改票</span></div><p class="guide">选择文献，复制选票，再粘贴到 GitHub 评论区发布。</p><div class="pick" id="pick" aria-live="polite">请先选择一篇文献</div>
+<label for="remark">加密备注 <span>（选填）</span></label><input type="text" id="remark" spellcheck="false" maxlength="180" placeholder="推荐理由或可补充的实验依据" autocomplete="off">
+<p class="hint">需登录 GitHub。账号和选项公开，备注在本机加密，仅组织者可读。每个账号以截止前最后一条有效评论为准。</p>
+<button class="primary" id="submit" disabled>生成并复制选票</button><div id="status" role="status"></div><div id="ready" hidden><textarea id="payload" aria-label="完整选票" readonly hidden></textarea><a id="post" class="primary" href="https://github.com/YalingMa0510/yalingma0510.github.io/issues/1#new_comment_field" target="_blank" rel="noopener noreferrer">去 GitHub 粘贴并发布评论</a><button type="button" id="recopy">重新复制选票</button></div><button type="button" class="secondary results"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M4 20v-6h3v6zM10.5 20V4h3v16zM17 20V9h3v11z"/></svg>查看票数</button></form>
+<div class="about"><details><summary>筛选依据与证据范围</summary><p>候选论文来自课题组主页，按 2026 年接收或正式发表筛选。GenSwarm 以期刊正式发表日期计入。标签可以重叠。</p><p>优先保留提供实机平台、机臂跟踪、敏捷飞行或群体协同方法的研究。纯目标估计、一般导航、单机技能恢复和对抗游戏未纳入。</p><p>论文说明技术依据。平台实际搭建情况、主动接触力控制和群体框架联调结果，仍需项目实验记录佐证。</p></details><a href="https://shiyuzhao.westlake.edu.cn/Publication.htm" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>课题组文献主页</a></div></aside></main></div>
+<div id="dock"><button class="secondary results"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" fill="none"><path d="M4 20v-6h3v6zM10.5 20V4h3v16zM17 20V9h3v11z"/></svg>票数</button><span id="short">尚未选择</span><button class="primary" id="next">填写备注并投票</button></div>
+<dialog id="results"><div class="row dialog-top"><h2>投票结果</h2><button class="close" aria-label="关闭">×</button></div><div id="chart" aria-live="polite"></div></dialog>
 <script>
-const target=document.getElementById('open');
-if(Date.now()>=Date.parse('2026-12-30T09:00:00Z')){
-  target.remove();
-  document.getElementById('message').textContent='本次投票已结束，感谢参与。';
-}else{
-  location.replace(target.href);
+const deadline=Date.parse('2026-12-30T09:00:00Z');
+const endpoint='https://api.github.com/repos/YalingMa0510/yalingma0510.github.io/issues/1/comments';
+const names=['PreGME','GenSwarm','GEAR','简单奖励与复杂群体行为','Infra-Swarm','无人机非平衡机动与强化学习'];
+function countBallots(comments){
+ const byUser=new Map();
+ for(const c of comments){
+  if(!c.user?.id||c.user.type!=='User'||!c.body)continue;
+  const t=Date.parse(c.created_at),u=Date.parse(c.updated_at);
+  if(!(t<deadline&&u<deadline))continue;
+  const match=c.body.trim().match(/^文献投票[ \t]+([1-6])(?:[ \t]+·[ \t]+[^\r\n<>]{1,80})?(?:\s*<!--FY1:([A-Za-z0-9+/=]{520,1800})-->)?$/u);
+  if(!match)continue;
+  const id=c.user.id, old=byUser.get(id);
+  if(!old||t>old.t||(t===old.t&&c.id>old.cid))byUser.set(id,{cid:c.id,t,user:c.user.login,n:Number(match[1]),note:match[2]||''});
+ }
+ const votes=[...byUser.values()],counts=names.map(()=>0);
+ for(const v of votes)counts[v.n-1]++;
+ return {counts,votes};
 }
-</script>
-</body></html>
+async function readBallots(){
+ const comments=[];
+ for(let i=1;i<=100;i++){
+  const res=await fetch(endpoint+'?per_page=100&page='+i,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(15000)});
+  if(!res.ok)throw Error('无法读取 GitHub 评论，请稍后重试。');
+  const chunk=await res.json();
+  if(!Array.isArray(chunk))throw Error('无法读取 GitHub 评论。');
+  comments.push(...chunk);
+  if(chunk.length<100)return countBallots(comments);
+ }
+ throw Error('评论过多，请联系组织者。');
+}
+const context=n=>new TextEncoder().encode('phase1-vote-2026-issue-1:'+n);
+
+async function makeBallot(n,note){
+ let text='文献投票 '+n+' · '+names[n-1];
+ if(!note)return text;
+ const pub=await crypto.subtle.importKey('spki',Uint8Array.from(atob('MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAtKrX2T+DGQSqJgIdAIBKxqPV+pWWFolXnShiZYVu9CKj3PXOQAEV693/vNoAvwqwYQp0geZOAMP8RPXwhSwTQxsP3BSu2dr6QyeVKrVGja1S1DCC9IIiH/abL7miTqgyJMMde1BRaCa3YilL8mmC2hslta3ZRbYM5EQ1zTsDQHnUkS40EVGS/5xOUQ2kJkDgi5cP3sMJFXU2w6KYJcDTLYpVU/66fgctdK5VNTo4Dsy1VCaTRoAr41KmtyJ1x5GH3nYYZP/EXyKkjRGhJoJsrE/ZTn5MfILbgVFXKI/TsSZOlXFLv/wf3t2e4Fyv0TtGOgJ9q07h2prLvi2jr8DbWp5BcxLPEqITj46idHRoTqlur63eoQz3/aesEt0P/WbtpAtA0ez1qKLc6ICkaMEreUO6BIwcJ3IGI7v7s2q8gppaGfhZgR/lAKTb7ls69y9CjTVhe9c4vmq3FHHftZ/3NHOL8cdhY9W2KZs4MQQGvqCcEPo0GCGsASRT0dDbon2ZAgMBAAE='),c=>c.charCodeAt(0)),{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']);
+ const key=await crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt']);
+ const iv=crypto.getRandomValues(new Uint8Array(12));
+ const wrapped=new Uint8Array(await crypto.subtle.encrypt({name:'RSA-OAEP'},pub,await crypto.subtle.exportKey('raw',key)));
+ const msg=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:context(n)},key,new TextEncoder().encode(note)));
+ return text+'\n\n<!--FY1:'+btoa(String.fromCharCode(...wrapped,...iv,...msg))+'-->';
+}
+
+const closeTime=deadline;
+function endIfDue(){
+ if(Date.now()<closeTime)return false;
+ document.title='投票已结束';
+ const main=document.createElement('main');
+ main.style.cssText='display:block;margin:18vh auto;padding:24px;text-align:center';
+ main.textContent='本次投票已于 2026 年 12 月 30 日 17:00（北京时间）结束。感谢参与！';
+ document.body.replaceChildren(main);
+ return true;
+}
+function timer(){if(!endIfDue())setTimeout(timer,Math.min(2147483000,Math.max(10,closeTime-Date.now()+5)))}
+addEventListener('pageshow',endIfDue);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)endIfDue()});
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const titles=all('article h2 label').map(x=>x.textContent);
+let selected=0,busy=false,revision=0;
+function reset(){
+ revision++;$('#ready').hidden=true;$('#payload').value='';$('#status').textContent='';draw();
+}
+function draw(){
+ $('#pick').textContent=titles[selected-1]||'请先选择一篇文献';
+ $('#short').textContent=names[selected-1]||'尚未选择';
+ $('#submit').disabled=busy||!selected;
+ $('#submit').textContent=busy?'正在生成…':'生成并复制选票';
+ $('#next').textContent=selected?'填写备注并投票':'前往投票';
+}
+draw();
+all('article').forEach(a=>a.querySelector('input').onchange=()=>{selected=Number(a.dataset.id);reset()});
+all('.chip').forEach(btn=>btn.onclick=()=>{
+ const t=btn.dataset.filter;
+ const notes=['','空中操作平台看 PreGME，集群感知平台看 Infra-Swarm。其他飞行样机只能作为补充参考。','PreGME 给出基座跟踪结果。评估末端精度还需位置和姿态误差曲线。','仅找到间接证据。拉车时能抑制外力扰动，不能据此认定已能按目标值主动调节六维接触力与力矩。','区分快速飞行动作与机臂协同运动。后者还需要机械臂参与下的动态操作实验。','GenSwarm 支撑语言指令到多机部署，群体行为研究支撑强化学习。两者的联合机制可参考下方 2025 年 LAMARL。'];
+ $('#filterNote').textContent=notes[t];$('#filterNote').hidden=t==='0';
+ all('.chip').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});
+ all('article').forEach(a=>a.hidden=t!=='0'&&!a.dataset.tags.split(',').includes(t));
+});
+$('#next').onclick=()=>{if(!selected){$('#short').textContent='请点选文献标题';return}$('#ballot').scrollIntoView({behavior:'smooth',block:'center'})};
+const watch=new IntersectionObserver(es=>{$('#dock').hidden=es[0].isIntersecting},{threshold:.35});watch.observe($('#ballot'));
+
+$('#remark').oninput=reset;
+async function copyBallot(){
+ const value=$('#payload').value;
+ try{await navigator.clipboard.writeText(value);$('#status').textContent='已复制。请在 GitHub 粘贴并点击 Comment，发布后才计票。';}
+ catch{$('#payload').hidden=false;$('#payload').select();$('#status').textContent='请先手动复制下方完整选票，再到 GitHub 粘贴并发布。'}
+}
+$('#recopy').onclick=copyBallot;
+$('#ballot').onsubmit=async e=>{
+ e.preventDefault();if(endIfDue()||busy||!selected)return;
+ const rev=revision;
+ busy=true;draw();$('#status').textContent='';
+ try{
+  const payload=await makeBallot(selected,$('#remark').value.trim());
+  if(rev!==revision||endIfDue())return;
+  $('#payload').value=payload;
+  $('#ready').hidden=false;
+  $('#payload').hidden=true;
+  await copyBallot();
+  if(window.innerWidth<=820)$('#ready').scrollIntoView({block:'nearest'});
+ }catch{if($('#status'))$('#status').textContent='备注加密失败，未生成选票。请使用新版浏览器，或去掉备注后重试。'}
+ finally{busy=false;if($('#submit'))draw()}
+};
+const dlg=$('#results');
+all('.results').forEach(b=>b.onclick=async()=>{
+ dlg.showModal();$('#chart').textContent='正在读取票数…';
+ try{
+  const {counts}=await readBallots();
+  const total=counts.reduce((a,b)=>a+b,0);
+  $('#chart').innerHTML='<p>共 '+total+' 票 · 每个 GitHub 账号计最后一票</p>'+titles.map((title,i)=>({title,n:counts[i]})).sort((a,b)=>b.n-a.n).map(({title,n})=>'<div class="result"><span>'+title+'</span><b>'+n+' 票</b></div><div class="bar"><i style="width:'+(total?100*n/total:0)+'%"></i></div>').join('');
+ }catch{$('#chart').textContent='GitHub 评论暂时无法读取，请稍后重试，或直接查看投票帖。'}
+});
+$('.close').onclick=()=>dlg.close();
+$('#copy').onclick=async()=>{const url='https://yalingma0510.github.io/phase1-vote/';try{await navigator.clipboard.writeText(url);$('#copy').textContent='链接已复制';}catch{window.prompt('复制投票链接',url)}};
+
+timer();
+
+</script></body></html>
