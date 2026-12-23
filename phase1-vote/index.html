@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>第一阶段文献投票</title>
+<style>
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f6f8fc;color:#162f59;font:16px/1.7 system-ui,sans-serif}main{max-width:28em;margin:24px}h1{font-size:26px}a{color:#1959bc;font-weight:600}p{color:#425c7f}
+</style></head>
+<body>
+<main><h1>第一阶段文献投票</h1>
+<p id="message">本次投票于北京时间 2026 年 12 月 30 日 17:00 截止。</p>
+<a id="open" href="https://aerial-robotics-phase1.cloudlessebony512.chatgpt.site/">进入投票页</a>
+</main>
+<script>
+const target=document.getElementById('open');
+if(Date.now()>=Date.parse('2026-12-30T09:00:00Z')){
+  target.remove();
+  document.getElementById('message').textContent='本次投票已结束，感谢参与。';
+}else{
+  location.replace(target.href);
+}
+</script>
+</body></html>
